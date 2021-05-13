@@ -1,4 +1,4 @@
-This page contains an annotated version of the `config.yml` file that explains what all the configuration options do.
+This page contains an annotated version of the `config.yml` file that should show you how to configure your plugin.
 
 ## Config.yml
 ```yml
