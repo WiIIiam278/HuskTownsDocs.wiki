@@ -1,5 +1,5 @@
 # Messages File
-HuskTowns allows you to customize the message contents and format through the `messages_xx-xx.yml` file, which can be found in the `/plugins/HuskTowns` folder generated after the plugin has been started once. The messages file is formatted using the [MineDown syntax](https://github.com/Phoenix616/MineDown)
+HuskTowns allows you to customize the message contents and format through the `messages_xx-xx.yml` file, which can be found in the `/plugins/HuskTowns` folder generated after the plugin has been started once. The messages file is formatted using advanced [MineDown syntax](https://github.com/Phoenix616/MineDown).
 
 ## Localisation
 HuskTowns currently only supports english (`en-gb`). If you'd like to translate HuskTowns to your language, let me know. Discounts can be provided for translators.
