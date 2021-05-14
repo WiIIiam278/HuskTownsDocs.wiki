@@ -3,7 +3,7 @@ This page contains a list of the various commands HuskTowns provides and the nee
 ## List of Commands
 Command | Usage | Description | Permission
 ------------ | ------------ | ------------- | -------------
-/town | `/town <command>` ([see below](https://github.com/WiIIiam278/HuskTownsDocs/wiki/Commands#town-command)) | Create, manage & view details about towns | `husktowns.command.town`
+/town | `/town <command>` ([see below](https://github.com/WiIIiam278/HuskTownsDocs/wiki/Commands_&_Permissions#town-command)) | Create, manage & view details about towns | `husktowns.command.town`
 /claim | `/claim` | Claim the chunk you are in for your town | `husktowns.command.claim`
 /unclaim | `/unclaim` | Unclaim a claimed chunk you are standing in | `husktowns.command.unclaim`
 /claimlist | `/claimlist [town] [page]` | View a list of a town's claims | `husktowns.command.claimlist`
