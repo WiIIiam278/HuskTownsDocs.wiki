@@ -1,5 +1,5 @@
 ## Download
-(coming soon)
+* [Polymart](https://polymart.org/resource/husktowns.1056)
 
 ## Wiki
 * [Home](https://github.com/WiIIiam278/HuskTownsDocs/wiki/)
