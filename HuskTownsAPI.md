@@ -1,4 +1,4 @@
-HuskTowns provides a developer API. The API accesses cached data and can be used to check for things such as players being able to build on certain chunks, etc.
+HuskTowns provides a developer API. The API accesses cached data and can be used to check for things such as players being able to build on certain chunks, etc. There's no API events right now (soonTM).
 
 ## Getting the API
 > ℹ️ Before you start: Add the plugin as a dependency on your project!
