@@ -35,14 +35,15 @@ Syntax | Description | Prerequisite | Permission
 `/town info <town>` | View information about a town | (N/A) | (N/A)
 `/town greeting <new message>` | Set a new town greeting message | Must be a trustee of a town | (N/A)
 `/town farewell <new message>` | Set a new town farewell message | Must be a trustee of a town | (N/A)
-`/town list` | See `/townlist` | (N/A) | (N/A)
-`/town claims` | See `/claimlist` | (N/A) | (N/A)
-`/town claim` | See `/claim` | Must be a trustee of a town  | (N/A)
-`/town unclaim` | See `/unclaim` | Must be a trustee of a town  | (N/A)
-`/town invite <player>` | See `/invite` | Must be a trustee of a town | (N/A)
-`/town evict <player>` | See `/evict` | Must be a trustee of a town | (N/A)
-`/town map` | See `/map` | (N/A) | (N/A)
-`/town promote <player>` | See `/promote` | Must be the town mayor | (N/A)
-`/town demote <player>` | See `/demote` | Must be the town mayor | (N/A)
-`/town plot [set/unset/assign/claim/unclaim]` | See `/plot` | Must be a trustee of a town | (N/A)
-`/town transfer <player>` | See `/transfer` | Must be the town mayor | (N/A)
+`/town list` | See `/townlist` | (N/A) | `husktowns.command.townlist`
+`/town claims` | See `/claimlist` | (N/A) | `husktowns.command.claimlist`
+`/town claim` | See `/claim` | Must be a trustee of a town  | `husktowns.command.claim`
+`/town unclaim` | See `/unclaim` | Must be a trustee of a town  | `husktowns.command.unclaim`
+`/town invite <player>` | See `/invite` | Must be a trustee of a town | `husktowns.command.invite`
+`/town evict <player>` | See `/evict` | Must be a trustee of a town | `husktowns.command.evict`
+`/town map` | See `/map` | (N/A) | `husktowns.command.map`
+`/town promote <player>` | See `/promote` | Must be the town mayor | `husktowns.command.promote`
+`/town demote <player>` | See `/demote` | Must be the town mayor | `husktowns.command.demote`
+`/town plot [set/unset/assign/claim/unclaim]` | See `/plot` | Must be a trustee of a town | `husktowns.command.plot`
+`/town transfer <player>` | See `/transfer` | Must be the town mayor | `husktowns.command.transfer`
+`/town help [page]` | View a list of HuskTowns commands | (N/A) | (N/A)
