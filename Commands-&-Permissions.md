@@ -23,3 +23,26 @@ Command | Usage | Description | Permission
 /husktowns | `/husktowns <about/help/update/reload>` | View information about HuskTowns | `husktowns.command.husktowns`
 
 ## /town Command
+Here's the available options for the /town command. All commands require the `husktowns.command.town` permission as well as any additional permissions if applicable in the table.
+Syntax | Description | Prerequisite | Permission
+------------ | ------------ | ------------- | -------------
+`/town create <name>` | Create a new town with the name | Must **not** be in a town | `husktowns.create_town`
+`/town deposit <$ amount>` | Deposit money into your town coffers | Must be in a town | (N/A)
+`/town leave` | Leave the town you are in | Must be in a town | (N/A)
+`/town rename <new name>` | Rename your town | Must be the town mayor | (N/A)
+`/town setspawn` | Set the town spawn where you're standing | Must be a trustee of a town and stand in a claim | (N/A)
+`/town spawn` | Teleport to your town's spawn | Must be in a town with a spawn set | Optional `husktowns.bypass_warmup` bypasses warmup time
+`/town info <town>` | View information about a town | (N/A) | (N/A)
+`/town greeting <new message>` | Set a new town greeting message | Must be a trustee of a town | (N/A)
+`/town farewell <new message>` | Set a new town farewell message | Must be a trustee of a town | (N/A)
+`/town list` | See `/townlist` | (N/A) | (N/A)
+`/town claims` | See `/claimlist` | (N/A) | (N/A)
+`/town claim` | See `/claim` | Must be a trustee of a town  | (N/A)
+`/town unclaim` | See `/unclaim` | Must be a trustee of a town  | (N/A)
+`/town invite <player>` | See `/invite` | Must be a trustee of a town | (N/A)
+`/town evict <player>` | See `/evict` | 
+`/town map` | See `/map` | (N/A) | (N/A)
+`/town promote <player>` | See `/promote` | Must be the town mayor | (N/A)
+`/town demote <player>` | See `/demote` | Must be the town mayor | (N/A)
+`/town plot [set/unset/assign/claim/unclaim]` | See `/plot` | Must be a trustee of a town | (N/A)
+`/town transfer <player>` | See `/transfer` | Must be the town mayor | (N/A)
