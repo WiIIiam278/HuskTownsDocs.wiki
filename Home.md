@@ -4,7 +4,7 @@
 Welcome to the **HuskTowns Wiki**, the documentation and help wiki for the HuskTowns plugin.
 
 ## Download
-(coming soon)
+* [Polymart](https://polymart.org/resource/husktowns.1056)
 
 ## Wiki
 ### Setup Guides
