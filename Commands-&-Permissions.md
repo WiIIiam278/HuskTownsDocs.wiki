@@ -40,7 +40,7 @@ Syntax | Description | Prerequisite | Permission
 `/town claim` | See `/claim` | Must be a trustee of a town  | (N/A)
 `/town unclaim` | See `/unclaim` | Must be a trustee of a town  | (N/A)
 `/town invite <player>` | See `/invite` | Must be a trustee of a town | (N/A)
-`/town evict <player>` | See `/evict` | 
+`/town evict <player>` | See `/evict` | Must be a trustee of a town | (N/A)
 `/town map` | See `/map` | (N/A) | (N/A)
 `/town promote <player>` | See `/promote` | Must be the town mayor | (N/A)
 `/town demote <player>` | See `/demote` | Must be the town mayor | (N/A)
