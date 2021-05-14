@@ -7,4 +7,11 @@ Welcome to the **HuskTowns Wiki**, the documentation and help wiki for the HuskT
 (coming soon)
 
 ## Guides
-(coming soon)
+### Setup
+* [Setup](https://github.com/WiIIiam278/HuskTownsDocs/wiki/Setup)
+* [Config File](https://github.com/WiIIiam278/HuskTownsDocs/wiki/Config-File)
+* [Messages File](https://github.com/WiIIiam278/HuskTownsDocs/wiki/Messages-File)
+* [Multi-Cluster Support](https://github.com/WiIIiam278/HuskTownsDocs/wiki/Multi-Cluster-Support)
+
+### Usage
+* [Commands & Permissions](https://github.com/WiIIiam278/HuskTownsDocs/wiki/Commands-&-Permissions)
