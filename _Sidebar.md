@@ -1,0 +1,15 @@
+## Download
+(coming soon)
+
+## Wiki
+### Setup Guides
+* [Setup](https://github.com/WiIIiam278/HuskTownsDocs/wiki/Setup)
+* [Config File](https://github.com/WiIIiam278/HuskTownsDocs/wiki/Config-File)
+* [Messages File](https://github.com/WiIIiam278/HuskTownsDocs/wiki/Messages-File)
+* [Multi-Cluster Support](https://github.com/WiIIiam278/HuskTownsDocs/wiki/Multi-Cluster-Support)
+
+### Usage Guides
+* [Commands & Permissions](https://github.com/WiIIiam278/HuskTownsDocs/wiki/Commands-&-Permissions)
+
+### Other
+* [Planned features](https://github.com/WiIIiam278/HuskTownsDocs/wiki/Planned-features)
