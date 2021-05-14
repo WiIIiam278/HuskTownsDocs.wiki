@@ -7,6 +7,7 @@ This page contains a list of the various commands HuskTowns provides and the nee
 * [Command alises](https://github.com/WiIIiam278/HuskTownsDocs/wiki/Commands-&-Permissions#Command-aliases)
 
 ## List of Commands
+Here's the list of HuskTowns commands. Many of these also have [command aliases](https://github.com/WiIIiam278/HuskTownsDocs/wiki/Commands-&-Permissions#Command-aliases) you can use. Some of them can also be used with the respective `/town` subcommand.
 Command | Usage | Description | Permission
 ------------ | ------------ | ------------- | -------------
 /town | `/town <command>` ([see below](https://github.com/WiIIiam278/HuskTownsDocs/wiki/Commands-&-Permissions#town-command)) | Create, manage & view details about towns | `husktowns.command.town`
