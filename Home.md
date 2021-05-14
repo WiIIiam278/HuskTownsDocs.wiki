@@ -18,3 +18,4 @@ Welcome to the **HuskTowns Wiki**, the documentation and help wiki for the HuskT
 
 ### Other
 * [Planned features](https://github.com/WiIIiam278/HuskTownsDocs/wiki/Planned-features)
+* [Developer API](https://github.com/WiIIiam278/HuskTownsDocs/wiki/HuskTownsAPI)
