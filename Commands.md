@@ -1,6 +1,4 @@
-> :warning: WIP
-
-This page contains a list of the various commands HuskTowns provides.
+This page contains a list of the various commands HuskTowns provides and the needed permissions for them.
 
 ## List of Commands
 Command | Usage | Description | Permission
