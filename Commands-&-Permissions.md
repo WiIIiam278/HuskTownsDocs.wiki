@@ -1,5 +1,11 @@
 This page contains a list of the various commands HuskTowns provides and the needed permissions for them.
 
+### Jump to:
+* [List of commands](https://github.com/WiIIiam278/HuskTownsDocs/wiki/Commands-&-Permissions#List-of-Commands)
+* [/town command arguments](https://github.com/WiIIiam278/HuskTownsDocs/wiki/Commands-&-Permissions#town-command)
+* [Additional permissions](https://github.com/WiIIiam278/HuskTownsDocs/wiki/Commands-&-Permissions#Additional-permissions)
+* [Command alises](https://github.com/WiIIiam278/HuskTownsDocs/wiki/Commands-&-Permissions#Command-aliases)
+
 ## List of Commands
 Command | Usage | Description | Permission
 ------------ | ------------ | ------------- | -------------
