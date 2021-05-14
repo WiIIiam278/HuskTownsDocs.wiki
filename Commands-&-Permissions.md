@@ -45,3 +45,20 @@ Syntax | Description | Prerequisite | Permission
 `/town plot [set/unset/assign/claim/unclaim]` | See `/plot` | Must be a trustee of a town | `husktowns.command.plot`
 `/town transfer <player>` | See `/transfer` | Must be the town mayor | `husktowns.command.transfer`
 `/town help [page]` | View a list of HuskTowns commands | (N/A) | (N/A)
+
+## Additional permissions
+* `husktowns.*`-  Grant ALL permissions
+* `husktowns.administrator` - Grant ALL command permissions AND admin functions including access to make & build in admin claims, reload the plugin and check for updates.
+* `husktowns.player` - A simple pack granting players all the command permissions they need (not admin functions and claiming).
+* `husktowns.commands`, `husktowns.command.*` - Grant ALL command permissions.
+* `husktowns.bypass_warmup` - Grants the ability to bypass the teleport warmup countdown. If you are integrating with HuskHomes, then the settings and permissions for this are controlled by that plugin. [See the HuskHomes wiki for information on this](https://github.com/WiIIiam278/HuskHomes2/wiki/Permissions).
+
+## Command aliases
+> ℹ️ You can make your own command aliases in the spigot-provided commands.yml
+
+* `/town`: `/t`
+* `/unclaim`: `/delclaim`, `/abandonclaim`
+* `/claimlist`: `/claims`, `/claimslist`
+* `/promote`: `/trust`
+* `/demote`: `/untrust`
+* `/townlist`: `/towns`, `/townslist`
