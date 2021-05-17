@@ -22,6 +22,7 @@ bungee_options:
   server_id: 'server' # ID of this server on the bungee network (e.g "lobby")
   cluster_id: 0 # Cluster ID for multi-cluster support. Do not change unless you know what you're doing.
 general_options:
+  enable_town_chat: true # Whether or not to enable the town chat function
   invite_expiry: 120 # How long invites last before they become invalid after being sent
   teleport_warmup_secs: 5 # How many seconds of warmup before teleport. If you're using HuskHomes, control this in your HuskHomes config.
   teleport_warmup_sound: BLOCK_NOTE_BLOCK_BANJO # Teleport countdown sound
