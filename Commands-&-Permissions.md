@@ -26,7 +26,7 @@ Command | Usage | Description | Permission
 /transfer | `/transfer <player>` | Transfer ownership of your town | `husktowns.command.transfer`
 /autoclaim | `/autoclaim` | Automatically claim chunks as you walk | `husktowns.command.claim`
 /adminclaim | `/adminclaim` | Admin-claim the chunk you are standing in | `husktowns.administrator`
-/townbonus | `/townbonus <add/clear/view> <town> [number of bonus claim capacity to add] [number of bonus member capacity to add]` | Grant towns bonus claims or members | `husktowns.administrator`
+/townbonus | `/townbonus <add/clear/view> <town> [bonus max claims] [bonus max members]` | Grant towns bonus claims or members | `husktowns.administrator`
 /husktowns | `/husktowns <about/help/update/reload>` | View information about HuskTowns | `husktowns.command.husktowns`
 
 ## /town Command
