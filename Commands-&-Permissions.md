@@ -24,8 +24,9 @@ Command | Usage | Description | Permission
 /plot | `/plot [set/unset/assign/claim/unclaim]` | Make then manage a plot within your town | `husktowns.command.plot`
 /townchat | `/townchat <message>` | Send a message to members of your town | `husktowns.command.townchat`
 /transfer | `/transfer <player>` | Transfer ownership of your town | `husktowns.command.transfer`
-/adminclaim | `/adminclaim` | Admin-claim the chunk you are standing in | `husktowns.administrator`
 /autoclaim | `/autoclaim` | Automatically claim chunks as you walk | `husktowns.command.claim`
+/adminclaim | `/adminclaim` | Admin-claim the chunk you are standing in | `husktowns.administrator`
+/townbonus | `/townbonus <add/clear/view>` | Grant towns bonus claims or members | `husktowns.administrator`
 /husktowns | `/husktowns <about/help/update/reload>` | View information about HuskTowns | `husktowns.command.husktowns`
 
 ## /town Command
