@@ -22,6 +22,7 @@ Command | Usage | Description | Permission
 /evict | `/evict <player>` | Kick a player from your town | `husktowns.command.evict`
 /farm | `/farm` | Make a claimed chunk into a town farm | `husktowns.command.farm`
 /plot | `/plot [set/unset/assign/claim/unclaim]` | Make then manage a plot within your town | `husktowns.command.plot`
+/townchat | `/townchat <message>` | Send a message to members of your town | `husktowns.command.townchat`
 /transfer | `/transfer <player>` | Transfer ownership of your town | `husktowns.command.transfer`
 /adminclaim | `/adminclaim` | Admin-claim the chunk you are standing in | `husktowns.administrator`
 /autoclaim | `/autoclaim` | Automatically claim chunks as you walk | `husktowns.command.claim`
@@ -40,6 +41,7 @@ Syntax | Description | Prerequisite | Permission
 `/town info <town>` | View information about a town | (N/A) | (N/A)
 `/town greeting <new message>` | Set a new town greeting message | Must be a trustee of a town | (N/A)
 `/town farewell <new message>` | Set a new town farewell message | Must be a trustee of a town | (N/A)
+`/town chat <message>` | See `/townchat` | Must be in a town | `husktowns.command.townchat`
 `/town list` | See `/townlist` | (N/A) | `husktowns.command.townlist`
 `/town claims` | See `/claimlist` | (N/A) | `husktowns.command.claimlist`
 `/town claim` | See `/claim` | Must be a trustee of a town  | `husktowns.command.claim`
@@ -69,3 +71,4 @@ Syntax | Description | Prerequisite | Permission
 * `/promote`: `/trust`
 * `/demote`: `/untrust`
 * `/townlist`: `/towns`, `/townslist`
+* `/townchat`: `/tc`
