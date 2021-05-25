@@ -10,7 +10,7 @@ HuskTowns provides **placeholders** through the [PlaceholderAPI (PAPI) plugin](h
 
 ## Placeholders
 Placeholder | Replaced with | Notes
------------- | ------------ 
+------------ | ------------ | ------------ 
 `%husktowns_town_name%` | Name of the town the player is in | "Not in town" if they aren't in a town.
 `%husktowns_town_role%` | The player's current role (`mayor`, `trusted`, `citizen`) | "Not in town" if they aren't in a town.
 `%husktowns_town_mayor%` | Username of the mayor of the town the player is in | "Not in town" if they aren't in a town.
