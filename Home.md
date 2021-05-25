@@ -15,6 +15,7 @@ Welcome to the **HuskTowns Wiki**, the documentation and help wiki for the HuskT
 
 ### Usage Guides
 * [Commands & Permissions](https://github.com/WiIIiam278/HuskTownsDocs/wiki/Commands-&-Permissions)
+* [Placeholders](https://github.com/WiIIiam278/HuskTownsDocs/wiki/Placeholders)
 
 ### Other
 * [Planned features](https://github.com/WiIIiam278/HuskTownsDocs/wiki/Planned-features)
