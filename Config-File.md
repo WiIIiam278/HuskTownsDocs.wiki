@@ -66,6 +66,8 @@ integrations:
     claim_fill_opacity: 0.5 # Opacity of claims on Dynmap
     claim_stroke_opacity: 0 # Opacity of claim borders on Dynmap
     claim_stroke_weight: 1 # Thickness of claim borders on Dynmap
+  bluemap:
+    enabled: true # Enable BlueMap integration? Requires BlueMap.
 town_levelling:
   level_deposit_requirements: # Coffer deposit requirements to reach each level
     - 0.0 # Level 1
