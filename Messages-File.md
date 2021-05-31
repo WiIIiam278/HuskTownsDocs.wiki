@@ -12,7 +12,7 @@ To use an apostrophe or quotation mark in your message, prefix it with an additi
 ## MineDown
 > ℹ️ Please see the [MineDown README](https://github.com/Phoenix616/MineDown) for full syntax and formatting options!
 
-HuskTowns is formatted with MineDown. The table below outlines the basic formatting options available for messages, although advanced MineDown syntax options are supported. Note that not all of the customization strings are formatted using MineDown; chat buttons, chat button hover tool-tips & item list dividers are not formatted.
+HuskTowns is formatted with MineDown. The table below outlines the basic formatting options available for messages, although advanced MineDown syntax options are supported.
 
 ### Classic Syntax
  Description   | Syntax             | More Info
