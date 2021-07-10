@@ -2,7 +2,7 @@
 HuskTowns allows you to customize the message contents and format through the `messages_xx-xx.yml` file, which can be found in the `/plugins/HuskTowns` folder generated after the plugin has been started once. The messages file is formatted using advanced [MineDown syntax](https://github.com/Phoenix616/MineDown).
 
 ## Localisation
-HuskTowns currentl supports English (`en-gb`) and Italian (`it-it`). If you'd like to translate HuskTowns to your language, let me know. Discounts can be provided for translators.
+HuskTowns currently supports English (`en-gb`) and Italian (`it-it`). If you'd like to translate HuskTowns to your language, let me know. Discounts can be provided for translators.
 
 ## Placeholders
 Most of the messages have placeholders that the plugin will automatically populate. They follow an order in terms of %1% gets populated with the correct text, followed by %2%; so when updating the messages take care to ensure that the order of the placeholders remains.
