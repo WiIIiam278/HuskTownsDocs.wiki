@@ -8,86 +8,86 @@ This page contains an annotated version of the `config.yml` file that should sho
 #  ------------------------------
 # Configuration guide: https://github.com/WiIIiam278/HuskTownsDocs/wiki/Config-File
 
-language: 'en-gb'
+language: 'en-gb' # Language file to use
 data_storage_options:
-  storage_type: 'SQLite'
-  mysql_credentials:
+  storage_type: 'SQLite' # Database type (SQLite or mySQL; latter is required for Bungee features)
+  mysql_credentials: # If you are using mySQL, enter the credentials below
     host: 'localhost'
     port: 3306
     database: 'HuskTowns'
     username: 'root'
     password: 'pa55w0rd'
     params: '?autoReconnect=true&useSSL=false'
-  table_names:
+  table_names: # Names for the tables on the database. Don't change unless you know what you are doing
     player_table: 'husktowns_players'
     towns_table: 'husktowns_towns'
     claims_table: 'husktowns_claims'
     locations_table: 'husktowns_locations'
     bonuses_table: 'husktowns_bonus'
 bungee_options:
-  enable_bungee_mode: false
-  server_id: 'server'
-  cluster_id: 0
+  enable_bungee_mode: false # Whether to enable bungee compatibility if you are using the plugin on multiple servers on a proxied network
+  server_id: 'server' # The ID of this server on the bungee network (e.g if the server is "/server survival1" put "survival1" here.
+  cluster_id: 0 # The ID of the cluster of servers if you are using multiple-clusters of HuskTowns servers on the network. Don't change unless you know what you are doing!
 general_options:
-  enable_town_chat: true
-  toggelable_town_chat: true
-  invite_expiry: 120
-  teleport_warmup_secs: 5
-  teleport_warmup_sound: BLOCK_NOTE_BLOCK_BANJO
-  teleport_complete_sound: ENTITY_ENDERMAN_TELEPORT
-  teleport_cancel_sound: ENTITY_ITEM_BREAK
-  claim_inspection_tool: 'stick'
-  admin_town_name: 'Administrators'
-  admin_town_color: '#ff7e5e'
-  set_town_spawn_in_first_claim: true
-  allow_killing_hostiles_everywhere: true
-  prohibited_town_names:
+  enable_town_chat: true # Allow /townchat <message> ?
+  toggelable_town_chat: true # Allow players to toggle /townchat with the command? (Might not work with some Bungee-chat plugins as that overrides the chat event)
+  invite_expiry: 120 # How many seconds after a town invite is sent should it expire?
+  teleport_warmup_secs: 5 # How long it takes to warm up a teleport to town spawn (If you are using HuskHomes integration, this and the other teleport settings is set in the HuskHomes config.yml instead)
+  teleport_warmup_sound: BLOCK_NOTE_BLOCK_BANJO # Sound that is made during countdown
+  teleport_complete_sound: ENTITY_ENDERMAN_TELEPORT # Sound that is made when teleporting
+  teleport_cancel_sound: ENTITY_ITEM_BREAK # Sound that is made when teleporting is cancelled
+  claim_inspection_tool: 'stick' # The inspection item you can use to inspect claims in the world by right clicking
+  admin_town_name: 'Administrators' # Name of the admin town (what admin claims are claimed by)
+  admin_town_color: '#ff7e5e' # Color of the admin town
+  set_town_spawn_in_first_claim: true # When players create their first town claim, should the town spawn be automatically set in it?
+  allow_killing_hostiles_everywhere: true # Override claim permissions for players to let them kill hostile monsters anywhere
+  prohibited_town_names: # List of strings town names cannot contain
     - admin
-  unclaimable_worlds:
+  unclaimable_worlds: # List of worlds that claims cannot be made in
     - world_nether
     - world_the_end
-  help_menu:
-    hide_commands_without_permission: true
-    hide_husktowns_command: false
-  use_database_fallback_on_cache_fail: false
+  help_menu: 
+    hide_commands_without_permission: true # Whether to hide commands on /husktowns help that users don't have permission for
+    hide_husktowns_command: false # Whether to hide the /husktowns command from the /husktowns help menu
+  use_database_fallback_on_cache_fail: false # Whether to fallback on the database if caches fail. Not recommended unless you are experiencing cache synchronisation issues. Contact us for support first!
 explosion_damage_options:
-  disable_explosions_in_claims: true
-  allow_explosions_in_farm_chunks: true
-  claimable_worlds_explosion_rule: ABOVE_SEA_LEVEL
-  unclaimable_worlds_explosion_rule: EVERYWHERE
+  disable_explosions_in_claims: true # Whether to disable all explosions within claims
+  allow_explosions_in_farm_chunks: true # Irrespective of the previous option, whether to allow explosions in farm chunks
+  claimable_worlds_explosion_rule: ABOVE_SEA_LEVEL # Outside of claims on worlds where players CAN make claims, where should explosion damage be allowed? (EVERYWHERE, NOWHERE, ABOVE_SEA_LEVEL)
+  unclaimable_worlds_explosion_rule: EVERYWHERE # Outside of claims on worlds where players CANNOT make claims, where should explosion damage be allowed? (EVERYWHERE, NOWHERE, ABOVE_SEA_LEVEL)
 pvp_options:
-  block_pvp_in_claims: true
-  block_friendly_fire: true
-  block_pvp_outside_claims: true
-  block_pvp_in_unclaimable_worlds: false
+  block_pvp_in_claims: true # Block PvP between players in claims?
+  block_friendly_fire: true # Block PvP between fellow town residents?
+  block_pvp_outside_claims: true # Block PvP between players outside claims?
+  block_pvp_in_unclaimable_worlds: false # Block PvP in worlds where claims cannot be made?
 integrations:
   economy:
-    enabled: true
-    town_creation_cost: 150.0
-    welcome_message_cost: 0.0
-    farewell_message_cost: 0.0
-    town_set_spawn_cost: 50.0
-    town_rename_cost: 100.0
-    deposit_notification_threshold: 0.01
+    enabled: true # Whether to enable economy features? (Needed for town levelling and depositing in the coffers)
+    town_creation_cost: 150.0 # Cost to create a new town
+    welcome_message_cost: 0.0 # Cost to change the town welcome message
+    farewell_message_cost: 0.0 # Cost to change the town farewell message
+    town_set_spawn_cost: 50.0 # Cost to change the location of the town spawn
+    town_rename_cost: 100.0 # Cost to rename the town
+    deposit_notification_threshold: 0.01 # Percentage of the town's wealth of a deposit required for a notification to be broadcast to all town members. (0-1; higher numbers mean that people depositing into the coffers won't announce unless they deposit a lot of money at once)
   huskhomes:
-    enabled: true
-    block_sethome_in_other_towns: true
+    enabled: true # Enable integrating with HuskHomes for teleporting?
+    block_sethome_in_other_towns: true # Whether to block setting HuskHomes homes in other towns
   dynmap:
-    enabled: true
-    use_town_colors: true
-    default_town_color: '#4af7c9'
-    claim_fill_opacity: 0.5
-    claim_stroke_opacity: 0
-    claim_stroke_weight: 1
+    enabled: true # Whether to enable Dynmap support
+    use_town_colors: true # Use original town colors on the Dynmap?
+    default_town_color: '#4af7c9' # If not, then what color should towns be on the Dynmap?
+    claim_fill_opacity: 0.5 # 0-1; opacity of towns on the Dynmap
+    claim_stroke_opacity: 0 # Stroke opacity around claims on the Dynmap
+    claim_stroke_weight: 1 # Stroke weight around claims on the Dynmap
   bluemap:
-    enabled: true
+    enabled: true # Whether to enable BlueMap support
 town_levelling:
-  level_deposit_requirements:
-    - 0.0
-    - 500.0
-    - 2500.0
-    - 5000.0
-    - 10000.0
+  level_deposit_requirements: # Coffer deposit requirements to reach each level
+    - 0.0 # Level 1
+    - 500.0 # Level 2
+    - 2500.0 # Level 3
+    - 5000.0 # Level 4
+    - 10000.0 # Level 5..etc
     - 15000.0
     - 30000.0
     - 50000.0
@@ -103,12 +103,12 @@ town_levelling:
     - 5000000.0
     - 10000000.0
     - 50000000.0
-  level_max_claims:
-    - 10
-    - 15
-    - 20
-    - 25
-    - 50
+  level_max_claims: # Maximum claims towns can make at each level.
+    - 10 # Level 1
+    - 15 # Level 2
+    - 20 # Level 3
+    - 25 # Level 4
+    - 50 # Level 5.. etc
     - 60
     - 75
     - 80
@@ -124,12 +124,12 @@ town_levelling:
     - 500
     - 600
     - 700
-  level_max_members:
-    - 8
-    - 10
-    - 15
-    - 20
-    - 25
+  level_max_members: # Maximum members towns can have at each level.
+    - 8 # Level 1
+    - 10 # Level 2
+    - 15 # Level 3
+    - 20 # Level 4
+    - 25 # Level 5.. etc
     - 30
     - 30
     - 30
