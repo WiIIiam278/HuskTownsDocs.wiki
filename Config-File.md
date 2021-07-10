@@ -87,7 +87,7 @@ town_levelling:
     - 500.0 # Level 2
     - 2500.0 # Level 3
     - 5000.0 # Level 4
-    - 10000.0 # Level 5..etc
+    - 10000.0 # Level 5... etc
     - 15000.0
     - 30000.0
     - 50000.0
@@ -108,7 +108,7 @@ town_levelling:
     - 15 # Level 2
     - 20 # Level 3
     - 25 # Level 4
-    - 50 # Level 5.. etc
+    - 50 # Level 5... etc
     - 60
     - 75
     - 80
@@ -129,7 +129,7 @@ town_levelling:
     - 10 # Level 2
     - 15 # Level 3
     - 20 # Level 4
-    - 25 # Level 5.. etc
+    - 25 # Level 5... etc
     - 30
     - 30
     - 30
