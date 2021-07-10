@@ -68,7 +68,7 @@ integrations:
     farewell_message_cost: 0.0 # Cost to change the town farewell message
     town_set_spawn_cost: 50.0 # Cost to change the location of the town spawn
     town_rename_cost: 100.0 # Cost to rename the town
-    deposit_notification_threshold: 0.01 # Percentage of the town's wealth of a deposit required for a notification to be broadcast to all town members. (0-1; higher numbers mean that people depositing into the coffers won't announce unless they deposit a lot of money at once)
+    deposit_notification_threshold: 0.01 # 0-1; Percentage of the town's wealth of a deposit required for a notification to be broadcast to all town members. (higher numbers mean that people depositing into the coffers won't announce unless they deposit a lot of money at once)
   huskhomes:
     enabled: true # Enable integrating with HuskHomes for teleporting?
     block_sethome_in_other_towns: true # Whether to block setting HuskHomes homes in other towns
