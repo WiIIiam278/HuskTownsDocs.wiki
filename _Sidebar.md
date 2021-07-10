@@ -3,6 +3,9 @@
 * [Polymart](https://polymart.org/resource/husktowns.1056)
 * [Songoda](https://songoda.com/marketplace/product/husktowns-a-simple-bungee-compatible-towny-style-protection-plugin.622)
 
+## Support
+* [Discord](https://discord.gg/tVYhJfyDWG)
+
 ## Wiki
 * [Home](https://github.com/WiIIiam278/HuskTownsDocs/wiki/)
 ### Setup Guides
