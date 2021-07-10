@@ -1,7 +1,7 @@
 HuskTowns provides **placeholders** through the [PlaceholderAPI (PAPI) plugin](https://github.com/PlaceholderAPI/PlaceholderAPI) via a [special expansion](https://api.extendedclip.com/expansions/husktowns/).
 
 ## Setup
-1. Install PAPI and HuskTowns (version 1.2.5+) on your server
+1. Install PAPI and HuskTowns (version 1.3.1+) on your server
 2. Run `/papi ecloud download HuskTowns` to download the HuskTowns expansion
    * If that doesn't work, download `HuskTowns-Expansion.jar` from the [PlaceholderAPI eCloud](https://api.extendedclip.com/expansions/husktowns/) and manually place this in your expansions directory under `/plugins/PlaceholderAPI/expansions`
 3. Type `/papi reload` or restart the server
@@ -9,6 +9,8 @@ HuskTowns provides **placeholders** through the [PlaceholderAPI (PAPI) plugin](h
    * You can test these in-game with the `/papi parse <player> <placeholder>` command
 
 ## Placeholders
+> ℹ️ During startup, town caches may take a shot while to initialise; during this time, placeholders will display "Loading..." text.
+
 Placeholder | Replaced with | Notes
 ------------ | ------------ | ------------ 
 `%husktowns_town_name%` | Name of the town the player is in | "Not in town" if they aren't in a town.
