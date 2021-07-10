@@ -1,4 +1,4 @@
-## Download
+## Buy & Download
 * [Spigot](https://www.spigotmc.org/resources/husktowns.92672/)
 * [Polymart](https://polymart.org/resource/husktowns.1056)
 * [Songoda](https://songoda.com/marketplace/product/husktowns-a-simple-bungee-compatible-towny-style-protection-plugin.622)
