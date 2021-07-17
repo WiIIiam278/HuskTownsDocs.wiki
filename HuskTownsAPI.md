@@ -7,7 +7,7 @@ Make an instance of the API with `HuskTownsAPI#getInstance()`
 
 #### Example
 ```java
-Plugin huskTowns = Bukkit.getPluginManager().getPermission("HuskTowns");
+Plugin huskTowns = Bukkit.getPluginManager().getPlugin("HuskTowns");
 if (huskTowns == null) {
   return;
 }
