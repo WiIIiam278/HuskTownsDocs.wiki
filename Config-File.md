@@ -37,6 +37,7 @@ general_options:
   teleport_complete_sound: ENTITY_ENDERMAN_TELEPORT # Sound that is made when teleporting
   teleport_cancel_sound: ENTITY_ITEM_BREAK # Sound that is made when teleporting is cancelled
   claim_inspection_tool: 'stick' # The inspection item you can use to inspect claims in the world by right clicking
+  town_map_square_radius: 5 # How big the claim /map is
   admin_town_name: 'Administrators' # Name of the admin town (what admin claims are claimed by)
   admin_town_color: '#ff7e5e' # Color of the admin town
   set_town_spawn_in_first_claim: true # When players create their first town claim, should the town spawn be automatically set in it?
