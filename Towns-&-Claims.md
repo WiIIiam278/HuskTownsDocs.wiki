@@ -1,9 +1,12 @@
 **Towns** are at the heart of the HuskTowns plugin. All towns have one mayor and can have a certain of members dependent on the town level. Members can additionally be trusted to give them additional privileges. The main purpose of towns, however, is to claim land. Towns can claim a certain number of chunks in the world which will be protected from grief by outsiders. Claimed chunks within a town can then be made into plots which players can then be assigned and added to - or farms, which can provide public utility.
 
 ## Creating a town
+<details>
+  <summary>Click to expand!</summary>
 <img src="https://i.gyazo.com/3bbff68b56aa23b4a8be5301ee227bb2.gif" height="275" />
 
 To create a town, use the `/town create <name>` command. Mayors can disband towns with the `/town disband` command.
+</details>
 
 ## Joining a town
 <img src="https://i.gyazo.com/6e556422494dcee55bb9968098b94683.gif" height="275" />
