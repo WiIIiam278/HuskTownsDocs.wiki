@@ -1,4 +1,4 @@
-HuskTowns provides a developer API. The API accesses cached data and can be used to check for things such as players being able to build on certain chunks, etc. There's no API events right now (soonTM).
+HuskTowns provides a developer API. The API accesses cached data and can be used to check for things such as players being able to build on certain chunks, etc. There is not currently an Events API but this is planned soon.
 
 ## Getting the API
 > ℹ️ Before you start: Add the plugin as a dependency on your project!
@@ -136,3 +136,85 @@ if (canBuild) {
 } else {
   player.sendMessage("You don't have access to build here.")
 }
+```
+
+### Get a list of all the town names
+#### Method
+```java
+/**
+* Get a list of the names of all towns
+* @return A HashSet of all town names
+*/
+HashSet<String>  towns = HuskTownsAPI.getInstance().getTowns();
+```
+
+#### Example
+```java
+HashSet<String>  towns = HuskTownsAPI.getInstance().getTowns();
+StringJoiner joiner = new StringJoiner(", ");
+for (String townName : towns) {
+  joiner.add(townName);
+}
+player.sendMessage("Towns on the server: " + joiner.toString());
+```
+
+### Get a list of all the town names who have a public spawn
+#### Method
+```java
+/**
+* Get a list of the names of all towns who have their town spawn set to public
+* @return A HashSet of the names of all towns with their spawn set to public
+*/
+HashSet<String>  publicSpawnTowns = HuskTownsAPI.getInstance().getTownsWithPublicSpawn();
+```
+
+#### Example
+```java
+HashSet<String>  publicSpawnTowns = HuskTownsAPI.getInstance().getTownsWithPublicSpawn();
+StringJoiner joiner = new StringJoiner(", ");
+for (String townName : publicSpawnTowns ) {
+  joiner.add(townName);
+}
+player.sendMessage("Towns you can build in: " + joiner.toString());
+```
+
+### Get town bio / greeting / farewell message
+#### Methods
+```java
+/**
+* Returns the message sent to players when they enter a town's claim
+* @param townName The name of the town
+* @return The town's greeting message.
+*/
+String  welcomeMessage = HuskTownsAPI.getInstance().getTownGreetingMessage(String townName);
+
+/**
+* Returns the message sent to players when they leave a town's claim
+* @param townName The name of the town
+* @return The town's farewell message.
+*/
+String  farewellMessage = HuskTownsAPI.getInstance().getTownFarewellMessage(String townName);
+
+/**
+* Returns the bio of a town
+* @param townName The name of the town
+* @return The town's bio.
+*/
+String  bio = HuskTownsAPI.getInstance().getTownBio(String townName);
+```
+
+#### Example
+```java
+HuskTownsAPI huskTownsAPI = HuskTownsAPI.getInstance();
+Player player;
+
+if (huskTownsAPI.isInTown(player) {
+  final String townName = huskTownsAPI.getPlayerTown(player)
+  player.sendMessage("You are in the town, " + townName);
+  player.sendMessage(huskTownsAPI.getBio("Bio: " + townName));
+  player.sendMessage(huskTownsAPI.getWelcomeMessage("Greeting message: " + townName));
+  player.sendMessage(huskTownsAPI.getFarewellMessage("Farewell message: " + townName));
+} else {
+  player.sendMessage("You are not in a town!");
+}
+```
