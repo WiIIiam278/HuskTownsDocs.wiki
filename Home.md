@@ -3,22 +3,28 @@
 
 Welcome to the **HuskTowns Wiki**, the documentation and help wiki for the HuskTowns plugin.
 
-## Buy & Download
-* [Spigot](https://www.spigotmc.org/resources/husktowns.92672/)
-* [Polymart](https://polymart.org/resource/husktowns.1056)
-* [Songoda](https://songoda.com/marketplace/product/husktowns-a-simple-bungee-compatible-towny-style-protection-plugin.622)
-
-## Wiki
-### Setup Guides
-* [Setup](https://github.com/WiIIiam278/HuskTownsDocs/wiki/Setup)
-* [Config File](https://github.com/WiIIiam278/HuskTownsDocs/wiki/Config-File)
-* [Messages File](https://github.com/WiIIiam278/HuskTownsDocs/wiki/Messages-File)
-* [Multi-Cluster Support](https://github.com/WiIIiam278/HuskTownsDocs/wiki/Multi-Cluster-Support)
-
-### Usage Guides
-* [Commands & Permissions](https://github.com/WiIIiam278/HuskTownsDocs/wiki/Commands-&-Permissions)
-* [Placeholders](https://github.com/WiIIiam278/HuskTownsDocs/wiki/Placeholders)
-
+## Browse The Wiki  
+* 🏠 [[Home]]  
+* 🛒 [Buy HuskTowns](https://www.spigotmc.org/resources/husktowns.92672/):    
+  * 🛒[Spigot](https://www.spigotmc.org/resources/husktowns.92672/)    
+  * 🛒[Polymart](https://polymart.org/resource/husktowns.1056)    
+  * 🛒[Songoda](https://songoda.com/marketplace/product/husktowns-a-simple-bungee-compatible-towny-style-protection-plugin.622)      
+* 💬 [Discord Support](https://discord.gg/tVYhJfyDWG)  
+### Installation
+* 📚 [[Setup]]  
+* 🔗 [[Multi-cluster setup]]   
+### Configuration
+* 📄 [[Config File]]  
+* 📝 [[Messages File]]  
+### Using
+* 🖥️ [Commands & Permissions](Commands-&-Permissions)  
+* 🏙️ [[Towns]]  
+* 🚨 [[Claims]]  
+### Integrations
+* 💰 [[Economy Integration]]  
+* 🗺️ [[Map Integration]]  
+* 🚪 [[HuskHomes Integration]]  
+* ✍️ [Placeholders](Placeholder-Support)  
 ### Other
-* [Planned features](https://github.com/WiIIiam278/HuskTownsDocs/wiki/Planned-features)
-* [Developer API](https://github.com/WiIIiam278/HuskTownsDocs/wiki/HuskTownsAPI)
+* 📦 [[API]]  
+* 🚧 [[Roadmap]]
