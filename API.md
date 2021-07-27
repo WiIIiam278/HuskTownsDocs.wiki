@@ -1,4 +1,21 @@
-HuskTowns provides a developer API. The API accesses cached data and can be used to check for things such as players being able to build on certain chunks, etc. There is not currently an Events API but this is planned soon.
+HuskTowns provides a **developer API**. 
+
+The API accesses cached data and can be used to check for things such as players being able to build on certain chunks, etc. This page contains how to use the API and provides example usages for developers.
+
+There is not currently an Events API but this is planned to be implemented soon.
+
+### Table of Contents
+- [Getting the API](#getting-the-api)
+    + [Example](#example)
+- [Using the API](#using-the-api)
+  * [Check if a location or block is in the wilderness](#check-if-a-location-or-block-is-in-the-wilderness)
+  * [Get the name of a town at a location](#get-the-name-of-a-town-at-a-location)
+  * [Get whether a player is in a town](#get-whether-a-player-is-in-a-town)
+  * [Get the name of a town a player is in](#get-the-name-of-a-town-a-player-is-in)
+  * [Get whether the player can build at a location](#get-whether-the-player-can-build-at-a-location)
+  * [Get a list of all the town names](#get-a-list-of-all-the-town-names)
+  * [Get a list of all the town names who have a public spawn](#get-a-list-of-all-the-town-names-who-have-a-public-spawn)
+  * [Get town bio / greeting / farewell message](#get-town-bio---greeting---farewell-message)
 
 ## Getting the API
 > ℹ️ Before you start: Add the plugin as a dependency on your project!
