@@ -14,3 +14,56 @@ HuskTowns is designed to be a _simple bungee-compatible Towny-style protection p
 
 ## The roadmap
 > :warning: The roadmap does not provide dates for when features will be added, but is in approximate order of priority to be added.
+
+### Ability to delete all claims with /delclaim all
+* This should definitely have a big red confirmation message, but should be possible - will require some cache updating cross-server.
+* Tracked in issue #19
+
+### Town flag system
+* The /flags (/town flags) command will be introduced
+* The command will bring up a chat interface allowing players to toggle flags for their town letting players control options about what can be done in them by claim members and other settings. Examples:
+  * Mob spawning
+  * Explosion damage
+  * Fire damage (Currently not actually protected at all. Most servers have fire tick off but this should still be a thing)
+  * Mob griefing
+  * PvP
+  * Ability to creative fly(?)
+* Only the town mayor(?) will be able to change flags
+* Town flags will be able to be set for each type of chunk (regular, plot, farm)
+* The config file will contain the default flag settings for a town
+* /admintown flags will let admins change the flags for admin claims
+
+### "Plaza" chunks
+* I'd like to add another chunk type; "Plaza"
+* In plazas, members of the public will be able to do everything EXCEPT build or open containers.
+  * Players can press buttons, levers, open doors, trapdoors, fence gates, board minecarts, horses, etc
+* Great for shopping areas and farms you want members to be able to publicly access
+
+### Better help menu for /town
+* I'd like to make it so /town help displays a list of the /town subcommands rather than the big generic help menu. This will be more intuitive and helpful for new players. The old help menu will still be accessible with /husktowns help.
+
+### More customization with translatable strings.
+* At the moment there's a bunch of stuff that you can't customize the color of due to technical restrictions.
+
+### Shift+Right click with inspection tool to view all claim borders in a 5-chunk radius
+* Tracked in issue #25
+
+### More options for how the claim border particles appear
+* Tracked in issue #17
+
+### Improved town coffers system + plot taxing and selling
+* I'd like to make it possible to (optionally via the config) withdraw from your town coffers. 
+  * This should be an action restricted to the mayor(?). 
+  * It should not be possible to withdraw more than it would to decrease the town's level such that it would not be able to sustain the number of claims and members it has.
+* I'd like to make it possible for mayors, when making plots, to set a price for plots (/plot setprice, /plot setrent), to set a price for initially claiming the plot and rent respectively. Both will be zero by default.
+* Rent and price payments will go directly into the town coffers (thus increasing the town level!)
+* I'd like to add a feature whereby server admins can impose a regular tax on towns.
+  * The tax rate should be based on the town's level multiplied by the number of claims and members and could be charged at configurable intervals (default: hourly).
+
+### Confirmation when spending money
+* Just a message saying "Are you sure you want to spend X to do Y?"
+* Bit finicky to implement, which is why I haven't, but not really that hard.
+* Should probably also be a thing in HuskHomes, too.
+
+### Allow import from Towny
+* Requires me doing a bunch of tedious Towny API testing and work. I'd also like to get taxable / price set town plots done first as that's a major feature. Towny also has a bunch of stuff that Husk Towns does not like nations.  
