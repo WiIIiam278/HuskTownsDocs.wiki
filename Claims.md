@@ -31,5 +31,13 @@ Finally, you can use the `/plot` command again, or the `/plot remove` command to
 
 Farm claim chunks let any regular member of the town build within them, perfect for town farms and public works projects. Stand in a claim and type `/farm` to make it a farm - and use this command again to return a farm chunks to a regular claim.
 
+
+## Town spawn
+<img src="https://i.gyazo.com/1820ced0c3c0bd4e0b38c35a28a0459c.gif" height="275" /><img src="https://i.gyazo.com/d8132599ab414d14bc8c30e3750ed739.gif" height="275" />
+
+Towns can have a spawn point in their town! This is automatically created when a town creates their first claim, but can be moved with `/town setspawn`. Members of the town can teleport to it with `/town spawn`.
+
+Additionally, it's possible to open up your town spawn to be public. You can toggle the privacy of your town's spawn with `/town publicspawn`. Public town spawns can be teleported to by any player (including non-town members) simply by using the `/town spawn <town>` command.
+
 ## Removing claims
 Towns can easily delete claims by standing in them and typing `/delclaim`
