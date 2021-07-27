@@ -1,4 +1,4 @@
-This page contains an annotated version of the `config.yml` file that should show you how to configure your plugin.
+This page contains an annotated version of the `config.yml` file that should show how you can configure HuskTowns.
 
 ## Config.yml
 ```yml
@@ -40,6 +40,7 @@ general_options:
   town_map_square_radius: 5 # How big the claim /map is
   admin_town_name: 'Administrators' # Name of the admin town (what admin claims are claimed by)
   admin_town_color: '#ff7e5e' # Color of the admin town
+  allow_public_access_to_farm_chunks: false # Allow non-town members to build in farm chunks?
   set_town_spawn_in_first_claim: true # When players create their first town claim, should the town spawn be automatically set in it?
   allow_killing_hostiles_everywhere: true # Override claim permissions for players to let them kill hostile monsters anywhere
   prohibited_town_names: # List of strings town names cannot contain
@@ -146,4 +147,5 @@ town_levelling:
     - 100
     - 100
     - 100
+config_file_version: '1.0' # Internal value, do NOT change!!
 ```
