@@ -206,7 +206,7 @@ String  bio = HuskTownsAPI.getInstance().getTownBio(String townName);
 #### Example
 ```java
 HuskTownsAPI huskTownsAPI = HuskTownsAPI.getInstance();
-Player player;
+Player player = e.getPlayer();
 
 if (huskTownsAPI.isInTown(player) {
   final String townName = huskTownsAPI.getPlayerTown(player)
