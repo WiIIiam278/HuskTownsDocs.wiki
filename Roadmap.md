@@ -51,6 +51,10 @@ HuskTowns is designed to be a _simple bungee-compatible Towny-style protection p
 ### More options for how the claim border particles appear
 * Tracked in issue #17
 
+### "Open to join" towns
+* Towns that you can join without needing an invite
+* Mayors should be able to enable this with /town open
+
 ### Improved town coffers system + plot taxing and selling
 * I'd like to make it possible to (optionally via the config) withdraw from your town coffers. 
   * This should be an action restricted to the mayor(?). 
