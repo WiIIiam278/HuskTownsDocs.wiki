@@ -74,15 +74,15 @@ integrations:
   huskhomes:
     enabled: true # Enable integrating with HuskHomes for teleporting?
     block_sethome_in_other_towns: true # Whether to block setting HuskHomes homes in other towns
-  dynmap:
-    enabled: true # Whether to enable Dynmap support
-    use_town_colors: true # Use original town colors on the Dynmap?
-    default_town_color: '#4af7c9' # If not, then what color should towns be on the Dynmap?
-    claim_fill_opacity: 0.5 # 0-1; opacity of towns on the Dynmap
-    claim_stroke_opacity: 0 # Stroke opacity around claims on the Dynmap
-    claim_stroke_weight: 1 # Stroke weight around claims on the Dynmap
-  bluemap:
-    enabled: true # Whether to enable BlueMap support
+  map:
+    enabled: false # Whether or not to enable the map integration
+    plugin: 'dynmap' # The map plugin to use (dynmap, bluemap, pl3xmap)
+    marker_set_name: 'Towns' # The name of the marker set
+    use_town_colors: true # Whether to use the color of towns on the map
+    default_town_color: '#4af7c9' # The color that will represent a town otherwise
+    claim_fill_opacity: 0.5 # The opacity of claims on the map
+    claim_stroke_opacity: 0 # The stroke opacity of claims on the map
+    claim_stroke_weight: 1 # The stroke weight of claims on the map
 town_levelling:
   level_deposit_requirements: # Coffer deposit requirements to reach each level
     - 0.0 # Level 1
