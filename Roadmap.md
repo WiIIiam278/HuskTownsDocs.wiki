@@ -17,7 +17,7 @@ HuskTowns is designed to be a _simple bungee-compatible Towny-style protection p
 
 ### Ability to delete all claims with /delclaim all
 * This should definitely have a big red confirmation message, but should be possible - will require some cache updating cross-server.
-* Tracked in issue #19
+* Tracked in [Issue #22](https://github.com/WiIIiam278/HuskTownsDocs/issues/22)
 
 ### Town flag system
 * The /flags (/town flags) command will be introduced
@@ -32,28 +32,33 @@ HuskTowns is designed to be a _simple bungee-compatible Towny-style protection p
 * Town flags will be able to be set for each type of chunk (regular, plot, farm)
 * The config file will contain the default flag settings for a town
 * /admintown flags will let admins change the flags for admin claims
+* Tracked in [Issue #31](https://github.com/WiIIiam278/HuskTownsDocs/issues/31)
 
 ### "Plaza" chunks
 * I'd like to add another chunk type; "Plaza"
 * In plazas, members of the public will be able to do everything EXCEPT build or open containers.
   * Players can press buttons, levers, open doors, trapdoors, fence gates, board minecarts, horses, etc
 * Great for shopping areas and farms you want members to be able to publicly access
+* Tracked in [Issue #33](https://github.com/WiIIiam278/HuskTownsDocs/issues/33)
 
 ### Better help menu for /town
 * I'd like to make it so /town help displays a list of the /town subcommands rather than the big generic help menu. This will be more intuitive and helpful for new players. The old help menu will still be accessible with /husktowns help.
+* Tracked in [Issue #34](https://github.com/WiIIiam278/HuskTownsDocs/issues/34)
 
 ### More customization with translatable strings.
 * At the moment there's a bunch of stuff that you can't customize the color of due to technical restrictions.
+* Tracked in [Issue #34](https://github.com/WiIIiam278/HuskTownsDocs/issues/35)
 
 ### Shift+Right click with inspection tool to view all claim borders in a 5-chunk radius
-* Tracked in issue #25
+* Tracked in [Issue #25](https://github.com/WiIIiam278/HuskTownsDocs/issues/25)
 
 ### More options for how the claim border particles appear
-* Tracked in issue #17
+* Tracked in [Issue #17](https://github.com/WiIIiam278/HuskTownsDocs/issues/17)
 
 ### "Open to join" towns
 * Towns that you can join without needing an invite
 * Mayors should be able to enable this with /town open
+* Tracked in [Issue #36](https://github.com/WiIIiam278/HuskTownsDocs/issues/36)
 
 ### Improved town coffers system + plot taxing and selling
 * I'd like to make it possible to (optionally via the config) withdraw from your town coffers. 
@@ -63,11 +68,14 @@ HuskTowns is designed to be a _simple bungee-compatible Towny-style protection p
 * Rent and price payments will go directly into the town coffers (thus increasing the town level!)
 * I'd like to add a feature whereby server admins can impose a regular tax on towns.
   * The tax rate should be based on the town's level multiplied by the number of claims and members and could be charged at configurable intervals (default: hourly).
+* Tracked in [Issue #37](https://github.com/WiIIiam278/HuskTownsDocs/issues/37)
 
 ### Confirmation when spending money
 * Just a message saying "Are you sure you want to spend X to do Y?"
 * Bit finicky to implement, which is why I haven't, but not really that hard.
 * Should probably also be a thing in HuskHomes, too.
+* Tracked in [Issue #38](https://github.com/WiIIiam278/HuskTownsDocs/issues/38)
 
 ### Allow import from Towny
 * Requires me doing a bunch of tedious Towny API testing and work. I'd also like to get taxable / price set town plots done first as that's a major feature. Towny also has a bunch of stuff that Husk Towns does not like nations.  
+* Tracked in [Issue #39](https://github.com/WiIIiam278/HuskTownsDocs/issues/39)
