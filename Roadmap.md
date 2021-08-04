@@ -34,13 +34,6 @@ HuskTowns is designed to be a _simple bungee-compatible Towny-style protection p
 * /admintown flags will let admins change the flags for admin claims
 * Tracked in [Issue #31](https://github.com/WiIIiam278/HuskTownsDocs/issues/31)
 
-### "Plaza" chunks
-* I'd like to add another chunk type; "Plaza"
-* In plazas, members of the public will be able to do everything EXCEPT build or open containers.
-  * Players can press buttons, levers, open doors, trapdoors, fence gates, board minecarts, horses, etc
-* Great for shopping areas and farms you want members to be able to publicly access
-* Tracked in [Issue #33](https://github.com/WiIIiam278/HuskTownsDocs/issues/33)
-
 ### Better help menu for /town
 * I'd like to make it so /town help displays a list of the /town subcommands rather than the big generic help menu. This will be more intuitive and helpful for new players. The old help menu will still be accessible with /husktowns help.
 * Tracked in [Issue #34](https://github.com/WiIIiam278/HuskTownsDocs/issues/34)
