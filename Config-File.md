@@ -43,7 +43,8 @@ general_options:
   allow_public_access_to_farm_chunks: false # Allow non-town members to build in farm chunks?
   set_town_spawn_in_first_claim: true # When players create their first town claim, should the town spawn be automatically set in it?
   allow_killing_hostiles_everywhere: true # Override claim permissions for players to let them kill hostile monsters anywhere
-  prohibited_town_names: # List of strings town names cannot contain
+  block_pvp_friendly_fire: true # Whether or not to block friendly fire between town members  
+prohibited_town_names: # List of strings town names cannot contain
     - admin
   unclaimable_worlds: # List of worlds that claims cannot be made in
     - world_nether
@@ -52,16 +53,62 @@ general_options:
     hide_commands_without_permission: true # Whether to hide commands on /husktowns help that users don't have permission for
     hide_husktowns_command: false # Whether to hide the /husktowns command from the /husktowns help menu
   use_database_fallback_on_cache_fail: false # Whether to fallback on the database if caches fail. Not recommended unless you are experiencing cache synchronisation issues. Contact us for support first!
-explosion_damage_options:
-  disable_explosions_in_claims: true # Whether to disable all explosions within claims
-  allow_explosions_in_farm_chunks: true # Irrespective of the previous option, whether to allow explosions in farm chunks
-  claimable_worlds_explosion_rule: ABOVE_SEA_LEVEL # Outside of claims on worlds where players CAN make claims, where should explosion damage be allowed? (EVERYWHERE, NOWHERE, ABOVE_SEA_LEVEL)
-  unclaimable_worlds_explosion_rule: EVERYWHERE # Outside of claims on worlds where players CANNOT make claims, where should explosion damage be allowed? (EVERYWHERE, NOWHERE, ABOVE_SEA_LEVEL)
-pvp_options:
-  block_pvp_in_claims: true # Block PvP between players in claims?
-  block_friendly_fire: true # Block PvP between fellow town residents?
-  block_pvp_outside_claims: true # Block PvP between players outside claims?
-  block_pvp_in_unclaimable_worlds: false # Block PvP in worlds where claims cannot be made?
+flag_options: # Set the default flags for within towns as well as the flag settings for wilderness and unclaimable worlds
+  default_town_flags:
+    regular_chunks:
+      explosion_damage: false
+      fire_damage: false
+      mob_griefing: false
+      monster_spawning: true
+      pvp: false
+      public_build_access: false
+      public_container_access: false
+      public_interact_access: false
+    farm_chunks:
+      explosion_damage: true
+      fire_damage: false
+      mob_griefing: false
+      monster_spawning: true
+      pvp: false
+      public_build_access: false
+      public_container_access: false
+      public_interact_access: false
+    plot_chunks:
+      explosion_damage: false
+      fire_damage: false
+      mob_griefing: false
+      monster_spawning: true
+      pvp: false
+      public_build_access: false
+      public_container_access: false
+      public_interact_access: false
+  wilderness_flags:
+    explosion_damage: true
+    fire_damage: true
+    mob_griefing: true
+    monster_spawning: true
+    pvp: false
+    public_build_access: true
+    public_container_access: true
+    public_interact_access: true
+  unclaimable_world_flags:
+    explosion_damage: true
+    fire_damage: true
+    mob_griefing: true
+    monster_spawning: true
+    pvp: true
+    public_build_access: true
+    public_container_access: true
+    public_interact_access: true
+  admin_claim_flags:
+    explosion_damage: false
+    fire_damage: false
+    mob_griefing: false
+    monster_spawning: false
+    pvp: false
+    public_build_access: false
+    public_container_access: false
+    public_interact_access: true
 integrations:
   economy:
     enabled: true # Whether to enable economy features? (Needed for town levelling and depositing in the coffers)
