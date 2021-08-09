@@ -57,7 +57,7 @@ HuskTowns is designed to be a _simple bungee-compatible Towny-style protection p
 * Towns that are owned by a Dummy Player, meaning they aren't owned by any real player or account
 * These towns are always active even after there are no real players in them
 * "/admintown create [town]"
-* Tracked in [Issue #22](https://github.com/WiIIiam278/HuskTownsDocs/issues/44)
+* Tracked in [Issue #44](https://github.com/WiIIiam278/HuskTownsDocs/issues/44)
 
 ### Improved town coffers system + plot taxing and selling
 * I'd like to make it possible to (optionally via the config) withdraw from your town coffers. 
