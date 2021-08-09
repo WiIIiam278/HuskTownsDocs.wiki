@@ -53,6 +53,11 @@ HuskTowns is designed to be a _simple bungee-compatible Towny-style protection p
 * Mayors should be able to enable this with /town open
 * Tracked in [Issue #36](https://github.com/WiIIiam278/HuskTownsDocs/issues/36)
 
+### "dummy account" towns
+* Towns that are owned by a Dummy Player, meaning they aren't owned by any real player or account
+* These towns are always active even after there are no real players in them
+* "/admintown create [town]"
+
 ### Improved town coffers system + plot taxing and selling
 * I'd like to make it possible to (optionally via the config) withdraw from your town coffers. 
   * This should be an action restricted to the mayor(?). 
