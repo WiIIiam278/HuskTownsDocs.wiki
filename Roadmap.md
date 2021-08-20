@@ -15,38 +15,16 @@ HuskTowns is designed to be a _simple bungee-compatible Towny-style protection p
 ## The roadmap
 > :warning: The roadmap does not provide dates for when features will be added, but is in approximate order of priority to be added.
 
-### Ability to delete all claims with /delclaim all
-* This should definitely have a big red confirmation message, but should be possible - will require some cache updating cross-server.
-* Tracked in [Issue #22](https://github.com/WiIIiam278/HuskTownsDocs/issues/22)
-
-### Town flag system
-* The /flags (/town flags) command will be introduced
-* The command will bring up a chat interface allowing players to toggle flags for their town letting players control options about what can be done in them by claim members and other settings. Examples:
-  * Mob spawning
-  * Explosion damage
-  * Fire damage (Currently not actually protected at all. Most servers have fire tick off but this should still be a thing)
-  * Mob griefing
-  * PvP
-  * Ability to creative fly(?)
-* Only the town mayor(?) will be able to change flags
-* Town flags will be able to be set for each type of chunk (regular, plot, farm)
-* The config file will contain the default flag settings for a town
-* /admintown flags will let admins change the flags for admin claims
-* Tracked in [Issue #31](https://github.com/WiIIiam278/HuskTownsDocs/issues/31)
-
-### Better help menu for /town
-* I'd like to make it so /town help displays a list of the /town subcommands rather than the big generic help menu. This will be more intuitive and helpful for new players. The old help menu will still be accessible with /husktowns help.
-* Tracked in [Issue #34](https://github.com/WiIIiam278/HuskTownsDocs/issues/34)
-
 ### More customization with translatable strings.
 * At the moment there's a bunch of stuff that you can't customize the color of due to technical restrictions.
 * Tracked in [Issue #34](https://github.com/WiIIiam278/HuskTownsDocs/issues/35)
 
-### Shift+Right click with inspection tool to view all claim borders in a 5-chunk radius
-* Tracked in [Issue #25](https://github.com/WiIIiam278/HuskTownsDocs/issues/25)
-
 ### More options for how the claim border particles appear
 * Tracked in [Issue #17](https://github.com/WiIIiam278/HuskTownsDocs/issues/17)
+
+### Allow towns to pick their own color code
+* By default towns should use the randomly generated code though
+* Tracked in [Issue #46](https://github.com/WiIIiam278/HuskTownsDocs/issues/46)
 
 ### "Open to join" towns
 * Towns that you can join without needing an invite
@@ -78,3 +56,32 @@ HuskTowns is designed to be a _simple bungee-compatible Towny-style protection p
 ### Allow import from Towny
 * Requires me doing a bunch of tedious Towny API testing and work. I'd also like to get taxable / price set town plots done first as that's a major feature. Towny also has a bunch of stuff that Husk Towns does not like nations.  
 * Tracked in [Issue #39](https://github.com/WiIIiam278/HuskTownsDocs/issues/39)
+
+## ✅ Done features
+>These features have been implemented!
+
+### Ability to delete all claims with /delclaim all
+* This should definitely have a big red confirmation message, but should be possible - will require some cache updating cross-server.
+* Tracked in [Issue #22](https://github.com/WiIIiam278/HuskTownsDocs/issues/22)
+
+### Town flag system
+* The /flags (/town flags) command will be introduced
+* The command will bring up a chat interface allowing players to toggle flags for their town letting players control options about what can be done in them by claim members and other settings. Examples:
+  * Mob spawning
+  * Explosion damage
+  * Fire damage (Currently not actually protected at all. Most servers have fire tick off but this should still be a thing)
+  * Mob griefing
+  * PvP
+  * Ability to creative fly(?)
+* Only the town mayor(?) will be able to change flags
+* Town flags will be able to be set for each type of chunk (regular, plot, farm)
+* The config file will contain the default flag settings for a town
+* /admintown flags will let admins change the flags for admin claims
+* Tracked in [Issue #31](https://github.com/WiIIiam278/HuskTownsDocs/issues/31)
+
+### Better help menu for /town
+* I'd like to make it so /town help displays a list of the /town subcommands rather than the big generic help menu. This will be more intuitive and helpful for new players. The old help menu will still be accessible with /husktowns help.
+* Tracked in [Issue #34](https://github.com/WiIIiam278/HuskTownsDocs/issues/34)
+
+### Shift+Right click with inspection tool to view all claim borders in a 5-chunk radius
+* Tracked in [Issue #25](https://github.com/WiIIiam278/HuskTownsDocs/issues/25)
