@@ -36,6 +36,8 @@ Here's the available options for the /town command. All commands require the `hu
 Syntax | Description | Prerequisite | Permission
 ------------ | ------------ | ------------- | -------------
 `/town create <name>` | Create a new town with the name | Must **not** be in a town | `husktowns.create_town`
+`/town settings` | View & modify town options | Must be a trustee of a town | (N/A)
+`/town flag [town] <chunk_type> <flag> <value>` | Modify town flags for each claim type | Must be a trustee of a town | (N/A)
 `/town deposit <$ amount>` | Deposit money into your town coffers | Must be in a town | (N/A)
 `/town leave` | Leave the town you are in | Must be in a town | (N/A)
 `/town rename <new name>` | Rename your town | Must be the town mayor | (N/A)
