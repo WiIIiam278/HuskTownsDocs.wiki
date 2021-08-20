@@ -57,8 +57,11 @@ HuskTowns is designed to be a _simple bungee-compatible Towny-style protection p
 * Requires me doing a bunch of tedious Towny API testing and work. I'd also like to get taxable / price set town plots done first as that's a major feature. Towny also has a bunch of stuff that Husk Towns does not like nations.  
 * Tracked in [Issue #39](https://github.com/WiIIiam278/HuskTownsDocs/issues/39)
 
+
+***
+
 ## ✅ Done features
->These features have been implemented!
+>These features have been implemented and so are no longer in the roadmap
 
 ### Ability to delete all claims with /delclaim all
 * This should definitely have a big red confirmation message, but should be possible - will require some cache updating cross-server.
