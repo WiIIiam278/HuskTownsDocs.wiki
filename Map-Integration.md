@@ -3,11 +3,11 @@ HuskTowns has optional support for integrating with popular server web map plugi
 * 💙 [BlueMap](https://www.spigotmc.org/resources/bluemap.83557/)
 * ⚡️ [Pl3xMap](https://github.com/pl3xgaming/Pl3xMap)
 
-If enabled, HuskHomes will add markers to your map showing the location of public homes and warps all over your server! You can then click on them to bring up information about the home/warp and a description. This can be great to allow players to plan their next journey and help identify locations on your server world.
+If enabled, HuskTowns will add markers to your map showing the location of public homes and warps all over your server! You can then click on them to bring up information about the home/warp and a description. This can be great to allow players to plan their next journey and help identify locations on your server world.
 
 ## Setup
 1. Make sure you have one of the supported map plugins installed on your server and that it is running the latest version.
-2. Turn off your server and navigate to `plugins/HuskHomes/config.yml`
+2. Turn off your server and navigate to `plugins/HuskTowns/config.yml`
 3. Scroll down until you find the `map` section in config.
 4. Under `map`, make sure `enabled:` is set to `true`
 5. Also under `map`, ensure `plugin:` is set to one of the supported plugins:
