@@ -1,4 +1,4 @@
-HuskTowns provides a **developer API**. 
+HuskTowns provides a **[Developer API](https://github.com/WiIIiam278/HuskTownsAPI)**. 
 
 The API accesses cached data and can be used to check for things such as players being able to build on certain chunks, etc. This page contains how to use the API and provides example usages for developers.
 
